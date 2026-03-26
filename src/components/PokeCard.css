@@ -1,0 +1,30 @@
+.pokecard {
+    width: 500px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+
+}
+
+.pokecard-name {
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+
+.pokecard-image {
+    width: 120px;
+    height: 120px;
+}
+
+.pokecard-button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #ffcc00;
+    cursor: pointer;
+    font-weight: bold;
+}
